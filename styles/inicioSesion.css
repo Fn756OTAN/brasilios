@@ -1,0 +1,124 @@
+body {
+    background-color: #000; /* Fondo negro como en la imagen */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background-color: #e6e6e6; /* Gris muy claro/blanco */
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 4px; /* Bordes ligeramente redondeados */
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 5px;
+}
+
+.logo-br{
+    width: 200px;
+    height: 100px;
+}
+h2 {
+    font-size: 1.2rem;
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+h3 {
+    text-align: left;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/* Estilo de los inputs (solo línea inferior) */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #000;
+    background: transparent;
+    padding: 8px 0;
+    outline: none;
+}
+
+/* Botones */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background-color: #b3b3b3; /* Gris del botón */
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.divider {
+    margin: 20px 0;
+    border-bottom: 1px solid #000;
+    line-height: 0.1em;
+}
+
+.divider span {
+    background: #e6e6e6;
+    padding: 0 10px;
+}
+
+.btn-google {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-google img {
+    width: 18px;
+}
+
+.logo-google{
+    height: 25px;
+}
+
+/* Links */
+.footer-links {
+    margin-top: 20px;
+}
+
+.footer-links a {
+    display: block;
+    font-size: 0.8rem;
+    color: #555;
+    text-decoration: underline;
+    margin-bottom: 5px;
+}
+
+.register-link {
+    color: #007bff !important;
+}
+
+.allado{
+    position: absolute;
+    left: 1000px;
+}
